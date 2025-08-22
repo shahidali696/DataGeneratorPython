@@ -1,0 +1,511 @@
+account_id,company_id,account_code,account_name,account_type,parent_account,opening_balance,currency,is_active
+ACC1000_CMP001,CMP001,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP001,CMP001,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP001,CMP001,1110,Cash and Cash Equivalents,Balance Sheet,1100,1222335.55,USD,True
+ACC1120_CMP001,CMP001,1120,Accounts Receivable,Balance Sheet,1100,257291.2,USD,True
+ACC1130_CMP001,CMP001,1130,Inventory,Balance Sheet,1100,1645719.94,USD,True
+ACC1140_CMP001,CMP001,1140,Prepaid Expenses,Balance Sheet,1100,1411930.29,USD,True
+ACC1200_CMP001,CMP001,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP001,CMP001,1210,"Property, Plant & Equipment",Balance Sheet,1200,1133815.93,USD,True
+ACC1220_CMP001,CMP001,1220,Oil and Gas Properties,Balance Sheet,1200,4720257.6,USD,True
+ACC1230_CMP001,CMP001,1230,Accumulated Depreciation,Balance Sheet,1200,4394201.37,USD,True
+ACC1240_CMP001,CMP001,1240,Intangible Assets,Balance Sheet,1200,1641921.62,USD,True
+ACC1250_CMP001,CMP001,1250,Long-term Investments,Balance Sheet,1200,3311649.46,USD,True
+ACC2000_CMP001,CMP001,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP001,CMP001,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP001,CMP001,2110,Accounts Payable,Balance Sheet,2100,821482.21,USD,True
+ACC2120_CMP001,CMP001,2120,Short-term Debt,Balance Sheet,2100,1833367.8,USD,True
+ACC2130_CMP001,CMP001,2130,Accrued Expenses,Balance Sheet,2100,944761.11,USD,True
+ACC2140_CMP001,CMP001,2140,Taxes Payable,Balance Sheet,2100,566516.32,USD,True
+ACC2200_CMP001,CMP001,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP001,CMP001,2210,Long-term Debt,Balance Sheet,2200,530923.64,USD,True
+ACC2220_CMP001,CMP001,2220,Deferred Tax Liabilities,Balance Sheet,2200,1144667.86,USD,True
+ACC2230_CMP001,CMP001,2230,Asset Retirement Obligations,Balance Sheet,2200,562346.14,USD,True
+ACC3000_CMP001,CMP001,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP001,CMP001,3100,Share Capital,Balance Sheet,3000,1795299.37,USD,True
+ACC3200_CMP001,CMP001,3200,Retained Earnings,Balance Sheet,3000,2703686.36,USD,True
+ACC3300_CMP001,CMP001,3300,Treasury Stock,Balance Sheet,3000,1258261.46,USD,True
+ACC4000_CMP001,CMP001,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP001,CMP001,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP001,CMP001,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP001,CMP001,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP001,CMP001,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP001,CMP001,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP001,CMP001,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP001,CMP001,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP001,CMP001,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP001,CMP001,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP001,CMP001,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP001,CMP001,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP001,CMP001,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP001,CMP001,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP001,CMP001,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP001,CMP001,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP001,CMP001,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP001,CMP001,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP001,CMP001,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP001,CMP001,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP001,CMP001,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP001,CMP001,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP001,CMP001,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP001,CMP001,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP001,CMP001,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP002,CMP002,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP002,CMP002,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP002,CMP002,1110,Cash and Cash Equivalents,Balance Sheet,1100,1174671.72,USD,True
+ACC1120_CMP002,CMP002,1120,Accounts Receivable,Balance Sheet,1100,4987934.27,USD,True
+ACC1130_CMP002,CMP002,1130,Inventory,Balance Sheet,1100,2596678.84,USD,True
+ACC1140_CMP002,CMP002,1140,Prepaid Expenses,Balance Sheet,1100,545456.12,USD,True
+ACC1200_CMP002,CMP002,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP002,CMP002,1210,"Property, Plant & Equipment",Balance Sheet,1200,330870.24,USD,True
+ACC1220_CMP002,CMP002,1220,Oil and Gas Properties,Balance Sheet,1200,637280.74,USD,True
+ACC1230_CMP002,CMP002,1230,Accumulated Depreciation,Balance Sheet,1200,3174485.6,USD,True
+ACC1240_CMP002,CMP002,1240,Intangible Assets,Balance Sheet,1200,3981188.89,USD,True
+ACC1250_CMP002,CMP002,1250,Long-term Investments,Balance Sheet,1200,2168583.84,USD,True
+ACC2000_CMP002,CMP002,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP002,CMP002,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP002,CMP002,2110,Accounts Payable,Balance Sheet,2100,173879.03,USD,True
+ACC2120_CMP002,CMP002,2120,Short-term Debt,Balance Sheet,2100,794157.61,USD,True
+ACC2130_CMP002,CMP002,2130,Accrued Expenses,Balance Sheet,2100,1992436.69,USD,True
+ACC2140_CMP002,CMP002,2140,Taxes Payable,Balance Sheet,2100,1081772.97,USD,True
+ACC2200_CMP002,CMP002,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP002,CMP002,2210,Long-term Debt,Balance Sheet,2200,1943602.84,USD,True
+ACC2220_CMP002,CMP002,2220,Deferred Tax Liabilities,Balance Sheet,2200,1728520.42,USD,True
+ACC2230_CMP002,CMP002,2230,Asset Retirement Obligations,Balance Sheet,2200,72387.99,USD,True
+ACC3000_CMP002,CMP002,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP002,CMP002,3100,Share Capital,Balance Sheet,3000,2190093.28,USD,True
+ACC3200_CMP002,CMP002,3200,Retained Earnings,Balance Sheet,3000,2076960.07,USD,True
+ACC3300_CMP002,CMP002,3300,Treasury Stock,Balance Sheet,3000,1657213.96,USD,True
+ACC4000_CMP002,CMP002,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP002,CMP002,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP002,CMP002,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP002,CMP002,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP002,CMP002,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP002,CMP002,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP002,CMP002,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP002,CMP002,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP002,CMP002,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP002,CMP002,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP002,CMP002,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP002,CMP002,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP002,CMP002,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP002,CMP002,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP002,CMP002,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP002,CMP002,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP002,CMP002,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP002,CMP002,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP002,CMP002,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP002,CMP002,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP002,CMP002,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP002,CMP002,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP002,CMP002,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP002,CMP002,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP002,CMP002,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP003,CMP003,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP003,CMP003,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP003,CMP003,1110,Cash and Cash Equivalents,Balance Sheet,1100,1407443.43,USD,True
+ACC1120_CMP003,CMP003,1120,Accounts Receivable,Balance Sheet,1100,3240712.81,USD,True
+ACC1130_CMP003,CMP003,1130,Inventory,Balance Sheet,1100,646605.65,USD,True
+ACC1140_CMP003,CMP003,1140,Prepaid Expenses,Balance Sheet,1100,2230349.73,USD,True
+ACC1200_CMP003,CMP003,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP003,CMP003,1210,"Property, Plant & Equipment",Balance Sheet,1200,2323246.16,USD,True
+ACC1220_CMP003,CMP003,1220,Oil and Gas Properties,Balance Sheet,1200,4773698.04,USD,True
+ACC1230_CMP003,CMP003,1230,Accumulated Depreciation,Balance Sheet,1200,4391679.41,USD,True
+ACC1240_CMP003,CMP003,1240,Intangible Assets,Balance Sheet,1200,1390606.35,USD,True
+ACC1250_CMP003,CMP003,1250,Long-term Investments,Balance Sheet,1200,2552871.95,USD,True
+ACC2000_CMP003,CMP003,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP003,CMP003,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP003,CMP003,2110,Accounts Payable,Balance Sheet,2100,398371.17,USD,True
+ACC2120_CMP003,CMP003,2120,Short-term Debt,Balance Sheet,2100,1829624.29,USD,True
+ACC2130_CMP003,CMP003,2130,Accrued Expenses,Balance Sheet,2100,1747511.21,USD,True
+ACC2140_CMP003,CMP003,2140,Taxes Payable,Balance Sheet,2100,631967.34,USD,True
+ACC2200_CMP003,CMP003,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP003,CMP003,2210,Long-term Debt,Balance Sheet,2200,1295951.51,USD,True
+ACC2220_CMP003,CMP003,2220,Deferred Tax Liabilities,Balance Sheet,2200,1237491.91,USD,True
+ACC2230_CMP003,CMP003,2230,Asset Retirement Obligations,Balance Sheet,2200,348036.57,USD,True
+ACC3000_CMP003,CMP003,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP003,CMP003,3100,Share Capital,Balance Sheet,3000,2311281.32,USD,True
+ACC3200_CMP003,CMP003,3200,Retained Earnings,Balance Sheet,3000,1664199.19,USD,True
+ACC3300_CMP003,CMP003,3300,Treasury Stock,Balance Sheet,3000,2358016.79,USD,True
+ACC4000_CMP003,CMP003,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP003,CMP003,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP003,CMP003,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP003,CMP003,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP003,CMP003,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP003,CMP003,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP003,CMP003,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP003,CMP003,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP003,CMP003,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP003,CMP003,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP003,CMP003,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP003,CMP003,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP003,CMP003,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP003,CMP003,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP003,CMP003,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP003,CMP003,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP003,CMP003,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP003,CMP003,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP003,CMP003,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP003,CMP003,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP003,CMP003,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP003,CMP003,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP003,CMP003,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP003,CMP003,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP003,CMP003,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP004,CMP004,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP004,CMP004,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP004,CMP004,1110,Cash and Cash Equivalents,Balance Sheet,1100,2698732.99,USD,True
+ACC1120_CMP004,CMP004,1120,Accounts Receivable,Balance Sheet,1100,102802.29,USD,True
+ACC1130_CMP004,CMP004,1130,Inventory,Balance Sheet,1100,1688364.68,USD,True
+ACC1140_CMP004,CMP004,1140,Prepaid Expenses,Balance Sheet,1100,195436.04,USD,True
+ACC1200_CMP004,CMP004,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP004,CMP004,1210,"Property, Plant & Equipment",Balance Sheet,1200,4652583.22,USD,True
+ACC1220_CMP004,CMP004,1220,Oil and Gas Properties,Balance Sheet,1200,4405737.2,USD,True
+ACC1230_CMP004,CMP004,1230,Accumulated Depreciation,Balance Sheet,1200,4175161.09,USD,True
+ACC1240_CMP004,CMP004,1240,Intangible Assets,Balance Sheet,1200,1606819.21,USD,True
+ACC1250_CMP004,CMP004,1250,Long-term Investments,Balance Sheet,1200,383833.32,USD,True
+ACC2000_CMP004,CMP004,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP004,CMP004,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP004,CMP004,2110,Accounts Payable,Balance Sheet,2100,1762118.72,USD,True
+ACC2120_CMP004,CMP004,2120,Short-term Debt,Balance Sheet,2100,1896551.42,USD,True
+ACC2130_CMP004,CMP004,2130,Accrued Expenses,Balance Sheet,2100,217024.23,USD,True
+ACC2140_CMP004,CMP004,2140,Taxes Payable,Balance Sheet,2100,997681.4,USD,True
+ACC2200_CMP004,CMP004,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP004,CMP004,2210,Long-term Debt,Balance Sheet,2200,184964.41,USD,True
+ACC2220_CMP004,CMP004,2220,Deferred Tax Liabilities,Balance Sheet,2200,1533174.22,USD,True
+ACC2230_CMP004,CMP004,2230,Asset Retirement Obligations,Balance Sheet,2200,1543377.14,USD,True
+ACC3000_CMP004,CMP004,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP004,CMP004,3100,Share Capital,Balance Sheet,3000,472335.25,USD,True
+ACC3200_CMP004,CMP004,3200,Retained Earnings,Balance Sheet,3000,1478318.9,USD,True
+ACC3300_CMP004,CMP004,3300,Treasury Stock,Balance Sheet,3000,1694430.42,USD,True
+ACC4000_CMP004,CMP004,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP004,CMP004,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP004,CMP004,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP004,CMP004,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP004,CMP004,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP004,CMP004,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP004,CMP004,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP004,CMP004,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP004,CMP004,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP004,CMP004,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP004,CMP004,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP004,CMP004,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP004,CMP004,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP004,CMP004,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP004,CMP004,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP004,CMP004,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP004,CMP004,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP004,CMP004,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP004,CMP004,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP004,CMP004,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP004,CMP004,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP004,CMP004,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP004,CMP004,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP004,CMP004,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP004,CMP004,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP005,CMP005,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP005,CMP005,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP005,CMP005,1110,Cash and Cash Equivalents,Balance Sheet,1100,1398777.48,USD,True
+ACC1120_CMP005,CMP005,1120,Accounts Receivable,Balance Sheet,1100,4374921.9,USD,True
+ACC1130_CMP005,CMP005,1130,Inventory,Balance Sheet,1100,2173375.91,USD,True
+ACC1140_CMP005,CMP005,1140,Prepaid Expenses,Balance Sheet,1100,1137811.21,USD,True
+ACC1200_CMP005,CMP005,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP005,CMP005,1210,"Property, Plant & Equipment",Balance Sheet,1200,2742550.84,USD,True
+ACC1220_CMP005,CMP005,1220,Oil and Gas Properties,Balance Sheet,1200,3676662.24,USD,True
+ACC1230_CMP005,CMP005,1230,Accumulated Depreciation,Balance Sheet,1200,1085640.21,USD,True
+ACC1240_CMP005,CMP005,1240,Intangible Assets,Balance Sheet,1200,1627409.83,USD,True
+ACC1250_CMP005,CMP005,1250,Long-term Investments,Balance Sheet,1200,4976231.85,USD,True
+ACC2000_CMP005,CMP005,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP005,CMP005,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP005,CMP005,2110,Accounts Payable,Balance Sheet,2100,1317262.21,USD,True
+ACC2120_CMP005,CMP005,2120,Short-term Debt,Balance Sheet,2100,904295.16,USD,True
+ACC2130_CMP005,CMP005,2130,Accrued Expenses,Balance Sheet,2100,1059272.89,USD,True
+ACC2140_CMP005,CMP005,2140,Taxes Payable,Balance Sheet,2100,285958.18,USD,True
+ACC2200_CMP005,CMP005,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP005,CMP005,2210,Long-term Debt,Balance Sheet,2200,488159.81,USD,True
+ACC2220_CMP005,CMP005,2220,Deferred Tax Liabilities,Balance Sheet,2200,709266.85,USD,True
+ACC2230_CMP005,CMP005,2230,Asset Retirement Obligations,Balance Sheet,2200,1197202.0,USD,True
+ACC3000_CMP005,CMP005,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP005,CMP005,3100,Share Capital,Balance Sheet,3000,767332.72,USD,True
+ACC3200_CMP005,CMP005,3200,Retained Earnings,Balance Sheet,3000,738630.41,USD,True
+ACC3300_CMP005,CMP005,3300,Treasury Stock,Balance Sheet,3000,305879.95,USD,True
+ACC4000_CMP005,CMP005,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP005,CMP005,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP005,CMP005,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP005,CMP005,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP005,CMP005,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP005,CMP005,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP005,CMP005,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP005,CMP005,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP005,CMP005,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP005,CMP005,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP005,CMP005,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP005,CMP005,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP005,CMP005,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP005,CMP005,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP005,CMP005,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP005,CMP005,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP005,CMP005,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP005,CMP005,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP005,CMP005,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP005,CMP005,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP005,CMP005,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP005,CMP005,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP005,CMP005,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP005,CMP005,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP005,CMP005,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP006,CMP006,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP006,CMP006,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP006,CMP006,1110,Cash and Cash Equivalents,Balance Sheet,1100,3192404.49,USD,True
+ACC1120_CMP006,CMP006,1120,Accounts Receivable,Balance Sheet,1100,1221814.74,USD,True
+ACC1130_CMP006,CMP006,1130,Inventory,Balance Sheet,1100,4536558.06,USD,True
+ACC1140_CMP006,CMP006,1140,Prepaid Expenses,Balance Sheet,1100,4312213.46,USD,True
+ACC1200_CMP006,CMP006,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP006,CMP006,1210,"Property, Plant & Equipment",Balance Sheet,1200,447201.01,USD,True
+ACC1220_CMP006,CMP006,1220,Oil and Gas Properties,Balance Sheet,1200,1266222.71,USD,True
+ACC1230_CMP006,CMP006,1230,Accumulated Depreciation,Balance Sheet,1200,3377991.11,USD,True
+ACC1240_CMP006,CMP006,1240,Intangible Assets,Balance Sheet,1200,1149760.36,USD,True
+ACC1250_CMP006,CMP006,1250,Long-term Investments,Balance Sheet,1200,748328.06,USD,True
+ACC2000_CMP006,CMP006,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP006,CMP006,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP006,CMP006,2110,Accounts Payable,Balance Sheet,2100,1874252.77,USD,True
+ACC2120_CMP006,CMP006,2120,Short-term Debt,Balance Sheet,2100,1163534.03,USD,True
+ACC2130_CMP006,CMP006,2130,Accrued Expenses,Balance Sheet,2100,971708.5,USD,True
+ACC2140_CMP006,CMP006,2140,Taxes Payable,Balance Sheet,2100,1580007.88,USD,True
+ACC2200_CMP006,CMP006,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP006,CMP006,2210,Long-term Debt,Balance Sheet,2200,1624619.15,USD,True
+ACC2220_CMP006,CMP006,2220,Deferred Tax Liabilities,Balance Sheet,2200,421299.33,USD,True
+ACC2230_CMP006,CMP006,2230,Asset Retirement Obligations,Balance Sheet,2200,239015.09,USD,True
+ACC3000_CMP006,CMP006,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP006,CMP006,3100,Share Capital,Balance Sheet,3000,1350048.43,USD,True
+ACC3200_CMP006,CMP006,3200,Retained Earnings,Balance Sheet,3000,1328378.01,USD,True
+ACC3300_CMP006,CMP006,3300,Treasury Stock,Balance Sheet,3000,1454371.54,USD,True
+ACC4000_CMP006,CMP006,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP006,CMP006,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP006,CMP006,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP006,CMP006,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP006,CMP006,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP006,CMP006,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP006,CMP006,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP006,CMP006,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP006,CMP006,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP006,CMP006,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP006,CMP006,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP006,CMP006,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP006,CMP006,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP006,CMP006,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP006,CMP006,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP006,CMP006,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP006,CMP006,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP006,CMP006,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP006,CMP006,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP006,CMP006,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP006,CMP006,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP006,CMP006,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP006,CMP006,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP006,CMP006,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP006,CMP006,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP007,CMP007,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP007,CMP007,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP007,CMP007,1110,Cash and Cash Equivalents,Balance Sheet,1100,3672471.66,USD,True
+ACC1120_CMP007,CMP007,1120,Accounts Receivable,Balance Sheet,1100,3399486.28,USD,True
+ACC1130_CMP007,CMP007,1130,Inventory,Balance Sheet,1100,4922409.54,USD,True
+ACC1140_CMP007,CMP007,1140,Prepaid Expenses,Balance Sheet,1100,582247.57,USD,True
+ACC1200_CMP007,CMP007,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP007,CMP007,1210,"Property, Plant & Equipment",Balance Sheet,1200,2072844.28,USD,True
+ACC1220_CMP007,CMP007,1220,Oil and Gas Properties,Balance Sheet,1200,1762582.77,USD,True
+ACC1230_CMP007,CMP007,1230,Accumulated Depreciation,Balance Sheet,1200,4322195.43,USD,True
+ACC1240_CMP007,CMP007,1240,Intangible Assets,Balance Sheet,1200,1318416.04,USD,True
+ACC1250_CMP007,CMP007,1250,Long-term Investments,Balance Sheet,1200,1032023.65,USD,True
+ACC2000_CMP007,CMP007,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP007,CMP007,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP007,CMP007,2110,Accounts Payable,Balance Sheet,2100,924796.42,USD,True
+ACC2120_CMP007,CMP007,2120,Short-term Debt,Balance Sheet,2100,872669.2,USD,True
+ACC2130_CMP007,CMP007,2130,Accrued Expenses,Balance Sheet,2100,593163.03,USD,True
+ACC2140_CMP007,CMP007,2140,Taxes Payable,Balance Sheet,2100,537122.57,USD,True
+ACC2200_CMP007,CMP007,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP007,CMP007,2210,Long-term Debt,Balance Sheet,2200,1850367.92,USD,True
+ACC2220_CMP007,CMP007,2220,Deferred Tax Liabilities,Balance Sheet,2200,914104.95,USD,True
+ACC2230_CMP007,CMP007,2230,Asset Retirement Obligations,Balance Sheet,2200,1729630.75,USD,True
+ACC3000_CMP007,CMP007,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP007,CMP007,3100,Share Capital,Balance Sheet,3000,1695943.41,USD,True
+ACC3200_CMP007,CMP007,3200,Retained Earnings,Balance Sheet,3000,246706.16,USD,True
+ACC3300_CMP007,CMP007,3300,Treasury Stock,Balance Sheet,3000,2997919.16,USD,True
+ACC4000_CMP007,CMP007,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP007,CMP007,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP007,CMP007,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP007,CMP007,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP007,CMP007,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP007,CMP007,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP007,CMP007,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP007,CMP007,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP007,CMP007,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP007,CMP007,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP007,CMP007,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP007,CMP007,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP007,CMP007,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP007,CMP007,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP007,CMP007,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP007,CMP007,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP007,CMP007,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP007,CMP007,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP007,CMP007,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP007,CMP007,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP007,CMP007,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP007,CMP007,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP007,CMP007,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP007,CMP007,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP007,CMP007,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP008,CMP008,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP008,CMP008,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP008,CMP008,1110,Cash and Cash Equivalents,Balance Sheet,1100,4196535.17,USD,True
+ACC1120_CMP008,CMP008,1120,Accounts Receivable,Balance Sheet,1100,4848081.66,USD,True
+ACC1130_CMP008,CMP008,1130,Inventory,Balance Sheet,1100,4639198.22,USD,True
+ACC1140_CMP008,CMP008,1140,Prepaid Expenses,Balance Sheet,1100,4258609.1,USD,True
+ACC1200_CMP008,CMP008,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP008,CMP008,1210,"Property, Plant & Equipment",Balance Sheet,1200,914924.44,USD,True
+ACC1220_CMP008,CMP008,1220,Oil and Gas Properties,Balance Sheet,1200,2479641.51,USD,True
+ACC1230_CMP008,CMP008,1230,Accumulated Depreciation,Balance Sheet,1200,1147361.77,USD,True
+ACC1240_CMP008,CMP008,1240,Intangible Assets,Balance Sheet,1200,2065097.43,USD,True
+ACC1250_CMP008,CMP008,1250,Long-term Investments,Balance Sheet,1200,387313.46,USD,True
+ACC2000_CMP008,CMP008,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP008,CMP008,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP008,CMP008,2110,Accounts Payable,Balance Sheet,2100,788997.58,USD,True
+ACC2120_CMP008,CMP008,2120,Short-term Debt,Balance Sheet,2100,1971352.25,USD,True
+ACC2130_CMP008,CMP008,2130,Accrued Expenses,Balance Sheet,2100,567145.96,USD,True
+ACC2140_CMP008,CMP008,2140,Taxes Payable,Balance Sheet,2100,1578937.67,USD,True
+ACC2200_CMP008,CMP008,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP008,CMP008,2210,Long-term Debt,Balance Sheet,2200,937266.32,USD,True
+ACC2220_CMP008,CMP008,2220,Deferred Tax Liabilities,Balance Sheet,2200,874864.6,USD,True
+ACC2230_CMP008,CMP008,2230,Asset Retirement Obligations,Balance Sheet,2200,1916769.4,USD,True
+ACC3000_CMP008,CMP008,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP008,CMP008,3100,Share Capital,Balance Sheet,3000,2986725.8,USD,True
+ACC3200_CMP008,CMP008,3200,Retained Earnings,Balance Sheet,3000,1711728.14,USD,True
+ACC3300_CMP008,CMP008,3300,Treasury Stock,Balance Sheet,3000,2183384.0,USD,True
+ACC4000_CMP008,CMP008,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP008,CMP008,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP008,CMP008,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP008,CMP008,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP008,CMP008,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP008,CMP008,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP008,CMP008,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP008,CMP008,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP008,CMP008,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP008,CMP008,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP008,CMP008,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP008,CMP008,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP008,CMP008,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP008,CMP008,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP008,CMP008,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP008,CMP008,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP008,CMP008,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP008,CMP008,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP008,CMP008,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP008,CMP008,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP008,CMP008,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP008,CMP008,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP008,CMP008,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP008,CMP008,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP008,CMP008,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP009,CMP009,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP009,CMP009,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP009,CMP009,1110,Cash and Cash Equivalents,Balance Sheet,1100,858504.44,USD,True
+ACC1120_CMP009,CMP009,1120,Accounts Receivable,Balance Sheet,1100,1553868.34,USD,True
+ACC1130_CMP009,CMP009,1130,Inventory,Balance Sheet,1100,4846675.89,USD,True
+ACC1140_CMP009,CMP009,1140,Prepaid Expenses,Balance Sheet,1100,2937983.42,USD,True
+ACC1200_CMP009,CMP009,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP009,CMP009,1210,"Property, Plant & Equipment",Balance Sheet,1200,2756756.49,USD,True
+ACC1220_CMP009,CMP009,1220,Oil and Gas Properties,Balance Sheet,1200,3765080.25,USD,True
+ACC1230_CMP009,CMP009,1230,Accumulated Depreciation,Balance Sheet,1200,380109.84,USD,True
+ACC1240_CMP009,CMP009,1240,Intangible Assets,Balance Sheet,1200,2962470.21,USD,True
+ACC1250_CMP009,CMP009,1250,Long-term Investments,Balance Sheet,1200,2563966.88,USD,True
+ACC2000_CMP009,CMP009,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP009,CMP009,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP009,CMP009,2110,Accounts Payable,Balance Sheet,2100,1712803.79,USD,True
+ACC2120_CMP009,CMP009,2120,Short-term Debt,Balance Sheet,2100,356993.82,USD,True
+ACC2130_CMP009,CMP009,2130,Accrued Expenses,Balance Sheet,2100,1923518.86,USD,True
+ACC2140_CMP009,CMP009,2140,Taxes Payable,Balance Sheet,2100,206217.36,USD,True
+ACC2200_CMP009,CMP009,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP009,CMP009,2210,Long-term Debt,Balance Sheet,2200,412358.67,USD,True
+ACC2220_CMP009,CMP009,2220,Deferred Tax Liabilities,Balance Sheet,2200,1210318.46,USD,True
+ACC2230_CMP009,CMP009,2230,Asset Retirement Obligations,Balance Sheet,2200,1366664.48,USD,True
+ACC3000_CMP009,CMP009,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP009,CMP009,3100,Share Capital,Balance Sheet,3000,782091.3,USD,True
+ACC3200_CMP009,CMP009,3200,Retained Earnings,Balance Sheet,3000,447671.18,USD,True
+ACC3300_CMP009,CMP009,3300,Treasury Stock,Balance Sheet,3000,2681833.21,USD,True
+ACC4000_CMP009,CMP009,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP009,CMP009,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP009,CMP009,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP009,CMP009,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP009,CMP009,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP009,CMP009,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP009,CMP009,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP009,CMP009,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP009,CMP009,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP009,CMP009,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP009,CMP009,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP009,CMP009,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP009,CMP009,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP009,CMP009,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP009,CMP009,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP009,CMP009,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP009,CMP009,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP009,CMP009,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP009,CMP009,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP009,CMP009,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP009,CMP009,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP009,CMP009,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP009,CMP009,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP009,CMP009,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP009,CMP009,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
+ACC1000_CMP010,CMP010,1000,Assets,Balance Sheet,,0.0,USD,True
+ACC1100_CMP010,CMP010,1100,Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1110_CMP010,CMP010,1110,Cash and Cash Equivalents,Balance Sheet,1100,1306455.2,USD,True
+ACC1120_CMP010,CMP010,1120,Accounts Receivable,Balance Sheet,1100,3013143.85,USD,True
+ACC1130_CMP010,CMP010,1130,Inventory,Balance Sheet,1100,3134969.4,USD,True
+ACC1140_CMP010,CMP010,1140,Prepaid Expenses,Balance Sheet,1100,2154202.09,USD,True
+ACC1200_CMP010,CMP010,1200,Non-Current Assets,Balance Sheet,1000,0.0,USD,True
+ACC1210_CMP010,CMP010,1210,"Property, Plant & Equipment",Balance Sheet,1200,2959994.22,USD,True
+ACC1220_CMP010,CMP010,1220,Oil and Gas Properties,Balance Sheet,1200,2661635.31,USD,True
+ACC1230_CMP010,CMP010,1230,Accumulated Depreciation,Balance Sheet,1200,4680060.66,USD,True
+ACC1240_CMP010,CMP010,1240,Intangible Assets,Balance Sheet,1200,1100870.08,USD,True
+ACC1250_CMP010,CMP010,1250,Long-term Investments,Balance Sheet,1200,3609339.82,USD,True
+ACC2000_CMP010,CMP010,2000,Liabilities,Balance Sheet,,0.0,USD,True
+ACC2100_CMP010,CMP010,2100,Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2110_CMP010,CMP010,2110,Accounts Payable,Balance Sheet,2100,515437.61,USD,True
+ACC2120_CMP010,CMP010,2120,Short-term Debt,Balance Sheet,2100,821782.4,USD,True
+ACC2130_CMP010,CMP010,2130,Accrued Expenses,Balance Sheet,2100,1359795.93,USD,True
+ACC2140_CMP010,CMP010,2140,Taxes Payable,Balance Sheet,2100,634994.31,USD,True
+ACC2200_CMP010,CMP010,2200,Non-Current Liabilities,Balance Sheet,2000,0.0,USD,True
+ACC2210_CMP010,CMP010,2210,Long-term Debt,Balance Sheet,2200,666545.53,USD,True
+ACC2220_CMP010,CMP010,2220,Deferred Tax Liabilities,Balance Sheet,2200,1516135.76,USD,True
+ACC2230_CMP010,CMP010,2230,Asset Retirement Obligations,Balance Sheet,2200,191459.07,USD,True
+ACC3000_CMP010,CMP010,3000,Equity,Balance Sheet,,0.0,USD,True
+ACC3100_CMP010,CMP010,3100,Share Capital,Balance Sheet,3000,1429028.02,USD,True
+ACC3200_CMP010,CMP010,3200,Retained Earnings,Balance Sheet,3000,2995517.88,USD,True
+ACC3300_CMP010,CMP010,3300,Treasury Stock,Balance Sheet,3000,2988679.7,USD,True
+ACC4000_CMP010,CMP010,4000,Revenue,Income Statement,,0.0,USD,True
+ACC4100_CMP010,CMP010,4100,Oil Sales,Income Statement,4000,0.0,USD,True
+ACC4200_CMP010,CMP010,4200,Gas Sales,Income Statement,4000,0.0,USD,True
+ACC4300_CMP010,CMP010,4300,Refined Product Sales,Income Statement,4000,0.0,USD,True
+ACC4400_CMP010,CMP010,4400,Other Revenue,Income Statement,4000,0.0,USD,True
+ACC5000_CMP010,CMP010,5000,Cost of Goods Sold,Income Statement,,0.0,USD,True
+ACC5100_CMP010,CMP010,5100,Lifting Costs,Income Statement,5000,0.0,USD,True
+ACC5200_CMP010,CMP010,5200,Transportation Costs,Income Statement,5000,0.0,USD,True
+ACC5300_CMP010,CMP010,5300,Refining Costs,Income Statement,5000,0.0,USD,True
+ACC6000_CMP010,CMP010,6000,Operating Expenses,Income Statement,,0.0,USD,True
+ACC6100_CMP010,CMP010,6100,Exploration Expenses,Income Statement,6000,0.0,USD,True
+ACC6110_CMP010,CMP010,6110,Seismic Costs,Income Statement,6100,0.0,USD,True
+ACC6120_CMP010,CMP010,6120,Exploratory Drilling,Income Statement,6100,0.0,USD,True
+ACC6200_CMP010,CMP010,6200,Production Expenses,Income Statement,6000,0.0,USD,True
+ACC6300_CMP010,CMP010,6300,General & Administrative,Income Statement,6000,0.0,USD,True
+ACC6400_CMP010,CMP010,6400,Selling & Marketing,Income Statement,6000,0.0,USD,True
+ACC6500_CMP010,CMP010,6500,Research & Development,Income Statement,6000,0.0,USD,True
+ACC6600_CMP010,CMP010,6600,Depreciation & Amortization,Income Statement,6000,0.0,USD,True
+ACC7000_CMP010,CMP010,7000,Other Income/Expenses,Income Statement,,0.0,USD,True
+ACC7100_CMP010,CMP010,7100,Interest Income,Income Statement,7000,0.0,USD,True
+ACC7200_CMP010,CMP010,7200,Interest Expense,Income Statement,7000,0.0,USD,True
+ACC7300_CMP010,CMP010,7300,Gain/Loss on Asset Sales,Income Statement,7000,0.0,USD,True
+ACC7400_CMP010,CMP010,7400,Foreign Exchange Gain/Loss,Income Statement,7000,0.0,USD,True
+ACC8000_CMP010,CMP010,8000,Taxes,Income Statement,,0.0,USD,True
+ACC8100_CMP010,CMP010,8100,Income Tax Expense,Income Statement,8000,0.0,USD,True
